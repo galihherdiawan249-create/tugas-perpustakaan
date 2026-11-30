@@ -28,6 +28,9 @@ unset($_SESSION["err"]);
 
     <?php if ($status === "sukses") { ?>
         <p class="sukses">Pendaftaran anggota berhasil disimpan.</p>
+        <a href="data.php">
+        <button type="button">Lihat Data Anggota</button>
+    </a>
     <?php } ?>
 
     <form action="proses.php" method="post">
